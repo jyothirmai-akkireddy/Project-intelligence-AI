@@ -1,0 +1,9 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P3-01,Define strict risk and forecast schemas,Must,Milestone 2 Phase 2,Completed,Risks dependency gaps forecast unknowns and citations validated
+M2P3-02,Implement risk-specific project retrieval,Must,M2P3-01,Completed,Four project-scoped queries merge unique evidence chunks
+M2P3-03,Implement grounded risk analysis service,Must,M2P3-02,Completed,Validated scope and retrieved evidence feed strict Groq output
+M2P3-04,Implement deterministic severity,Must,M2P3-01,Completed,Backend recalculates severity and overall risk level
+M2P3-05,Persist risk-agent lifecycle,Must,M2P3-03,Completed,Pending running completed and sanitized failed states persisted
+M2P3-06,Expose run and latest risk APIs,Must,M2P3-03,Completed,POST and GET project analysis risks endpoints added
+M2P3-07,Add automated and live verification,Must,M2P3-01|M2P3-02|M2P3-03|M2P3-04|M2P3-05|M2P3-06,Completed,114-test regression build and temporary live analysis passed
+M2P3-08,Add risk results to frontend,Could,Milestone 2 Phase 5,Deferred,Frontend orchestration and analysis views remain scheduled for Phase 5

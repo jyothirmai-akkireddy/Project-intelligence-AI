@@ -1,0 +1,12 @@
+ID,Test,Expected,Actual,Test type
+P3-UT01,PDF extraction,Text and page metadata,Passed,Generated in-memory file
+P3-UT02,DOCX extraction,Text and paragraph metadata,Passed,Generated in-memory file
+P3-UT03,CSV extraction,Text rows and column metadata,Passed,In-memory file
+P3-UT04,TXT extraction,UTF-8 text and line metadata,Passed,In-memory file
+P3-UT05,Corrupted or empty formats,Controlled extraction error,Passed,Automated local
+P3-UT06,Upload validation,Reject empty unsupported mismatch oversized,Passed,Automated local
+P3-UT07,Duplicate detection,HTTP 409 before record creation,Passed,Mocked workflow/API
+P3-UT08,Project isolation,Unrelated project cannot retrieve document,Passed,Mocked API
+P3-UT09,Status workflow,Pending to processing or failed,Passed,Mocked workflow
+P3-UT10,Regression suite,All previous tests pass,Passed,Automated local
+P3-IT01,Live private upload and persistence,Stored and retrievable,Passed on 2026-11-25,Live integration

@@ -1,0 +1,8 @@
+ID,Test,Expected,Actual,Test type
+M2P5-UT01,LangGraph node order,Scope runs before risk and blocker,Passed,Automated local
+M2P5-UT02,Latest analysis aggregation,Latest completed specialist runs combine into one result,Passed,Automated local
+M2P5-REG01,Backend regression,All backend tests pass,127 passed,Automated local
+M2P5-REG02,Frontend typecheck and lint,TypeScript and ESLint pass,Passed,Automated local
+M2P5-REG03,Frontend production build,Optimized Next.js build succeeds,Passed,Automated build
+M2P5-LIVE01,Combined live graph,All three agents complete through Supabase and Groq,Blocked by Groq HTTP 429,Live integration
+M2P5-LIVE02,Live cleanup,Temporary projects and cascaded records are deleted,Passed no records retained,Live integration

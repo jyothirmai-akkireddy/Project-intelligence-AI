@@ -1,0 +1,9 @@
+ID,Test,Expected,Actual,Test type
+P6-UT01,Valid semantic search,Ranked chunk citation returned,Passed,Mocked API
+P6-UT02,Request validation,Blank query and invalid bounds rejected,Passed,Automated local
+P6-UT03,Project existence,Unknown project rejected before embedding,Passed,Mocked service
+P6-UT04,RPC scoping,Project ID and bounds passed to RPC,Passed,Mocked repository
+P6-UT05,Error handling,Project model and database errors mapped safely,Passed,Mocked API
+P6-UT06,Regression suite,All previous tests pass,Passed,Automated local
+P6-IT01,Live cosine retrieval,Relevant indexed chunk and score returned,Passed with top similarity 0.3423,Live integration
+P6-IT02,Live project isolation,Empty project cannot retrieve another project's chunks,Passed on 2026-11-25,Live integration

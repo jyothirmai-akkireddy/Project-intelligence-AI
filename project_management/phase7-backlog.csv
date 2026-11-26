@@ -1,0 +1,9 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P7-01,Create typed FastAPI browser client,Must,Phase 6,Completed,Projects documents uploads health and retrieval integrated
+P7-02,Project selection and creation UI,Must,P7-01,Completed,Live project list selector metrics and create form
+P7-03,Document upload and status UI,Must,P7-01,Completed,Validated file chooser progress errors and indexed state
+P7-04,Semantic retrieval UI,Must,P7-01,Completed,Project-scoped query and cited ranked results
+P7-05,Loading empty and error states,Must,P7-02,Completed,Accessible explicit states across workflows
+P7-06,Responsive accessible workspace,Should,P7-02,Completed,Responsive layout labels focus states and live regions
+P7-07,End-to-end browser verification,Must,P7-04,Completed,Live project document and 34.2 percent retrieval result verified
+P7-08,Automated checks and documentation,Must,P7-07,Completed,Regression typecheck lint production build and records complete

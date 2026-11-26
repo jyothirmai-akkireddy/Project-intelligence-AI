@@ -1,0 +1,8 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P6-01,Create project-scoped cosine RPC,Must,Phase 5,Completed,Bounded security-invoker SQL function prepared in migration 003
+P6-02,Embed retrieval queries,Must,P6-01,Completed,Same validated all-MiniLM-L6-v2 embedder reused
+P6-03,Implement retrieval repository and service,Must,P6-02,Completed,Repository/service separation with project existence check
+P6-04,Expose validated retrieval API,Must,P6-03,Completed,POST search endpoint with bounded parameters and citations
+P6-05,Test project isolation and errors,Must,P6-04,Completed,Mocked API service and repository coverage
+P6-06,Live retrieval verification,Must,P6-01,Completed,Migration applied and retrieval/isolation verified against Supabase
+P6-07,Documentation and regression checks,Must,P6-05,Completed,Backend compile typecheck and lint passed; build hit known sandbox block

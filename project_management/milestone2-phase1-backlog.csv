@@ -1,0 +1,7 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P1-01,Define validated shared agent and evidence schemas,Must,Milestone 1,Completed,Agent types run states and evidence citations implemented with Pydantic
+M2P1-02,Add backend-only provider-neutral LLM configuration,Must,M2P1-01,Completed,OpenAI-compatible client uses environment configuration structured JSON and sanitized failures
+M2P1-03,Add prompt-injection and evidence boundaries,Must,M2P1-01,Completed,Untrusted document instructions are explicitly rejected and evidence delimiters are escaped
+M2P1-04,Add project-scoped agent run persistence,Must,M2P1-01,Completed,Migration 004 and repository support create get list and status transitions
+M2P1-05,Verify foundation and existing regression suite,Must,M2P1-02|M2P1-03|M2P1-04,Completed,New focused tests compilation and complete backend regression passed
+M2P1-06,Configure and live-test a selected model,Should,Groq API key,Completed,Groq openai/gpt-oss-20b returned strict schema-valid JSON on 2026-11-26

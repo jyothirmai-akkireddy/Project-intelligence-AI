@@ -1,0 +1,10 @@
+ID,Test,Expected,Actual,Test type
+P7-IT01,Backend health in UI,Connected state and version displayed,Passed,Live browser
+P7-IT02,Project list,Live projects selectable and metrics update,Passed,Live browser
+P7-IT03,Document status,Indexed source document displayed,Passed,Live browser
+P7-IT04,Semantic retrieval,Cited chunk and score displayed,Passed with 34.2 percent match,Live browser
+P7-IT05,Empty project isolation,Search disabled without indexed documents,Passed,Live browser
+P7-UT01,TypeScript typecheck,No type errors,Passed,Automated local
+P7-UT02,ESLint,No lint errors,Passed with two configuration warnings,Automated local
+P7-UT03,Backend regression,All backend tests pass,74 passed,Automated local
+P7-BLD01,Production build,Next.js build completes,Passed with static generation,Build

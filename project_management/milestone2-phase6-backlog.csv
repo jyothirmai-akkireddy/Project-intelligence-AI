@@ -1,0 +1,9 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P6-01,Define cross-format acceptance criteria,Must,Milestone 2 Phase 5,Completed,Scope risk blocker decision action and citation checks defined
+M2P6-02,Create representative PDF fixture,Must,M2P6-01,Completed,Generated in memory and parsed by production PDF parser
+M2P6-03,Create representative DOCX fixture,Must,M2P6-01,Completed,Generated in memory and parsed by production DOCX parser
+M2P6-04,Create representative CSV fixture,Must,M2P6-01,Completed,Generated in memory and parsed by production CSV parser
+M2P6-05,Create representative TXT fixture,Must,M2P6-01,Completed,Generated in memory and parsed by production text parser
+M2P6-06,Validate grounded specialist outputs,Must,M2P6-02|M2P6-03|M2P6-04|M2P6-05,Completed,All specialist citation and similarity checks pass across formats
+M2P6-07,Add milestone verification command,Must,M2P6-06,Completed,verify-milestone2.ps1 runs backend frontend and build checks
+M2P6-08,Run final milestone regression,Must,M2P6-07,Completed,131 tests compilation typecheck lint and build passed

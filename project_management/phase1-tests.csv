@@ -1,0 +1,8 @@
+ID,Test,Expected,Actual
+UT01,Root API,HTTP 200,Passed in Linux environment
+UT02,Health API,Healthy response,Passed in Linux environment
+UT03,Unknown endpoint,HTTP 404,Passed in Linux environment
+UT04,Allowed CORS origin,Accepted,Passed in Linux environment
+UT05,Disallowed CORS origin,Rejected,Passed in Linux environment
+UT06,Frontend build,Successful,Pending
+UT07,Browser connection and offline handling,Correct status,Pending

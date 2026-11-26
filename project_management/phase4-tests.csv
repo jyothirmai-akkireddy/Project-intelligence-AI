@@ -1,0 +1,9 @@
+ID,Test,Expected,Actual,Test type
+P4-UT01,Short text,One trimmed chunk with exact offsets,Passed,Automated local
+P4-UT02,Long text,Bounded ordered overlapping chunks,Passed,Automated local
+P4-UT03,Configuration validation,Invalid size and overlap rejected,Passed,Automated local
+P4-UT04,Metadata propagation,Extraction metadata and source offsets retained,Passed,Automated local
+P4-UT05,Project-scoped persistence,Document and project IDs stored without embeddings,Passed,Mocked repository
+P4-UT06,Ingestion integration,Extraction followed by chunk persistence,Passed,Mocked workflow
+P4-UT07,Failure handling,Chunk persistence failure marks document failed,Passed,Mocked workflow
+P4-UT08,Regression suite,All previous backend tests pass,Passed,Automated local

@@ -1,0 +1,8 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P5-01,Add LangGraph runtime,Must,Milestone 2 Phase 4,Completed,LangGraph 1.x declared and installed
+M2P5-02,Implement typed multi-agent graph,Must,M2P5-01,Completed,Scope risk blocker execute sequentially with validated state
+M2P5-03,Expose combined analysis API,Must,M2P5-02,Completed,POST and GET project analysis endpoints added
+M2P5-04,Add frontend full-analysis control,Must,M2P5-03,Completed,Active project can launch coordinated analysis
+M2P5-05,Add specialist result panels,Must,M2P5-04,Completed,Scope risk blocker decision and action results displayed
+M2P5-06,Add automated verification,Must,M2P5-01|M2P5-02|M2P5-03|M2P5-04|M2P5-05,Completed,127 backend tests and frontend production build passed
+M2P5-07,Complete combined live verification,Should,M2P5-06,Blocked,Groq Free tier returned HTTP 429 during the risk graph node

@@ -1,0 +1,2 @@
+# Architecture
+Next.js browser UI → FastAPI REST API → ingestion/project/retrieval services → Supabase PostgREST/PostgreSQL/pgvector and private Storage. The Phase 7 browser workspace calls only FastAPI for project creation/selection, document upload/status, and semantic retrieval. Supabase and model credentials remain backend-only. The unauthenticated local API must not be exposed publicly, and project scoping is not authorization.

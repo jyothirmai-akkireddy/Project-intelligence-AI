@@ -1,0 +1,9 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P4-01,Define blocker decision and action schemas,Must,Milestone 2 Phase 2,Completed,Strict validated findings and citations implemented
+M2P4-02,Implement blocker-specific retrieval,Must,M2P4-01,Completed,Four project-scoped queries merge unique evidence chunks
+M2P4-03,Implement grounded blocker service,Must,M2P4-02,Completed,Validated scope and evidence feed strict Groq output
+M2P4-04,Distinguish explicit and recommended actions,Must,M2P4-03,Completed,Action source is required and validated
+M2P4-05,Persist blocker-agent lifecycle,Must,M2P4-03,Completed,Pending running completed and sanitized failed states persisted
+M2P4-06,Expose run and latest blocker APIs,Must,M2P4-03,Completed,POST and GET project analysis blockers endpoints added
+M2P4-07,Add automated and live verification,Must,M2P4-01|M2P4-02|M2P4-03|M2P4-04|M2P4-05|M2P4-06,Completed,125-test regression build and temporary live analysis passed
+M2P4-08,Add blocker results to frontend,Could,Milestone 2 Phase 5,Deferred,Frontend analysis views remain scheduled for Phase 5

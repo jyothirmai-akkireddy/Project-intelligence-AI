@@ -1,0 +1,16 @@
+ID,Test,Expected,Actual,Test type
+M2P1-UT01,Read LLM environment configuration,Settings are normalized and evaluated at call time,Passed,Automated local
+M2P1-UT02,Reject incomplete LLM configuration,Client fails before a network request,Passed,Automated local
+M2P1-UT02B,Allow keyless local model configuration,Local server receives no Authorization header,Passed,Automated mocked HTTP
+M2P1-UT03,Send structured model request,Backend authorization model and strict JSON schema are sent,Passed,Automated mocked HTTP
+M2P1-UT04,Sanitize provider errors,Provider response details and secrets are not exposed,Passed,Automated mocked HTTP
+M2P1-UT05,Enforce model input limit,Oversized input is rejected before transmission,Passed,Automated local
+M2P1-UT06,Validate evidence citations,Invalid indices similarity or empty text are rejected,Passed,Automated local
+M2P1-SEC01,Escape untrusted document boundaries,Document text cannot close the application evidence delimiter,Passed,Automated local
+M2P1-UT07,Create agent run,Project and input document identifiers are serialized correctly,Passed,Automated repository
+M2P1-UT08,Read run with project isolation,Repository filters by both project and run identifier,Passed,Automated repository
+M2P1-UT09,Handle unknown run,Missing record produces a domain not-found error,Passed,Automated repository
+M2P1-UT10,Record failed run,Terminal timestamp is written and stored error is bounded,Passed,Automated repository
+M2P1-REG01,Milestone 1 backend regression,All existing backend tests continue to pass,86 passed,Automated local
+M2P1-LIVE01,Live model structured output,Configured provider returns schema-conforming JSON,Passed with Groq openai/gpt-oss-20b on 2026-11-26,Live external
+M2P1-LIVE02,Live agent run persistence,Migration 004 stores and retrieves a project-scoped run,Passed create/read/delete on 2026-11-26,Live integration

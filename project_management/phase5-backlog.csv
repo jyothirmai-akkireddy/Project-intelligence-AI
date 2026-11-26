@@ -1,0 +1,7 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P5-01,Add approved embedding runtime,Must,Phase 4,Completed,Sentence Transformers 6.x dependency declared with lazy loading
+P5-02,Generate all-MiniLM-L6-v2 embeddings,Must,P5-01,Completed,Normalized batched encoding implemented
+P5-03,Validate vector output,Must,P5-02,Completed,Count dimension and finite-value validation
+P5-04,Persist chunk vectors,Must,P5-03,Completed,Embeddings inserted with project-scoped chunk rows
+P5-05,Track indexing status,Must,P5-04,Completed,Indexed only after persistence and failed on errors
+P5-06,Automated tests and documentation,Must,P5-05,Completed,Regression real-model and live Supabase verification passed

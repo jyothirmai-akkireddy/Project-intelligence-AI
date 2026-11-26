@@ -1,0 +1,2 @@
+# Research notes
+RAG retrieves relevant external information and provides it to a generation model. Embeddings represent semantic meaning in vectors. Vector databases support similarity search. Multi-agent architecture separates specialized tasks and coordinates their outputs. Scope defines project boundaries; deliverables are outputs; milestones are checkpoints; risks are uncertain future issues; blockers are existing impediments; dependencies link tasks; action items identify work to complete. These notes support the required study but do not certify personal completion.

@@ -1,0 +1,8 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+M2P2-01,Define strict scope analysis schemas,Must,Milestone 2 Phase 1,Completed,Goals deliverables milestones responsibilities assumptions unknowns and citations validated
+M2P2-02,Implement scope-specific project retrieval,Must,M2P2-01,Completed,Four project-scoped queries merge unique evidence chunks
+M2P2-03,Implement grounded scope extraction service,Must,M2P2-02,Completed,Groq structured output is validated against retrieved identifiers metadata and exact quotes
+M2P2-04,Persist scope-agent lifecycle,Must,M2P2-03,Completed,Pending running completed and failed states use project-scoped agent_runs
+M2P2-05,Expose run and latest scope APIs,Must,M2P2-03,Completed,POST and GET project analysis scope endpoints added
+M2P2-06,Add automated and live verification,Must,M2P2-01|M2P2-02|M2P2-03|M2P2-04|M2P2-05,Completed,97-test regression build and temporary live extraction passed
+M2P2-07,Add scope results to frontend,Could,Milestone 2 Phase 5,Deferred,Frontend orchestration and analysis views remain scheduled for Phase 5

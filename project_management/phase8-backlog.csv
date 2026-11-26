@@ -1,0 +1,7 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P8-01,Audit architecture and security boundaries,Must,Phase 7,Completed,Backend-only credentials private storage RLS CORS and project scoping reviewed
+P8-02,Resolve remaining quality warnings,Should,P8-01,Completed,ESLint and PostCSS anonymous export warnings removed
+P8-03,Create repeatable milestone verifier,Must,P8-01,Completed,Local suite plus optional live checks scripted
+P8-04,Run full automated regression,Must,P8-03,Completed,74 tests compile typecheck zero-warning lint and production build passed
+P8-05,Run live milestone smoke tests,Must,P8-03,Completed,Database storage ingestion indexing retrieval and isolation passed
+P8-06,Finalize milestone documentation,Must,P8-04,Completed,Status README records and completion report finalized

@@ -1,0 +1,9 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P3-01,Install approved parser dependencies,Must,Phase 2,Completed,PyMuPDF python-docx Pandas python-multipart installed
+P3-02,Validate upload type size and filename,Must,P3-01,Completed,20 MiB bounded read and extension/MIME validation
+P3-03,Extract PDF DOCX CSV TXT text and metadata,Must,P3-01,Completed,Four modular parsers implemented
+P3-04,Store original in private project path,Must,P3-02,Implemented,Live storage verification pending configuration
+P3-05,Detect duplicates with SHA-256,Must,P3-02,Completed,Project-scoped duplicate query and database uniqueness
+P3-06,Track processing status and errors,Must,P3-03,Completed,Pending processing and failed transitions implemented
+P3-07,Document APIs,Must,P3-04,Completed,Upload list and retrieve endpoints
+P3-08,Automated tests and documentation,Must,P3-07,Completed,Mocked/local suite and records updated

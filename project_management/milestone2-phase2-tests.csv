@@ -1,0 +1,13 @@
+ID,Test,Expected,Actual,Test type
+M2P2-UT01,Strict scope JSON schema,Every object forbids extra fields and requires declared properties,Passed,Automated local
+M2P2-UT02,Grounded scope workflow,Four retrieval topics feed validated persisted output,Passed,Automated mocked services
+M2P2-UT03,Require indexed evidence,Analysis is rejected before a run is created,Passed,Automated local
+M2P2-SEC01,Reject hallucinated chunk citation,Unknown chunk identifier fails and run is marked failed,Passed,Automated local
+M2P2-SEC02,Reject fabricated quote,Quote absent from retrieved content fails validation,Passed,Automated local
+M2P2-UT04,Read latest completed scope run,Repository filters by project agent type and completion state,Passed,Automated repository
+M2P2-API01,Run and retrieve scope analysis,POST and GET return validated typed output,Passed,Automated API
+M2P2-API02,Map scope domain failures,Missing project run documents and invalid model output map safely,Passed,Automated API
+M2P2-REG01,Backend regression,All backend tests pass,97 passed,Automated local
+M2P2-REG02,Frontend regression,Typecheck lint and optimized build pass,Passed,Automated local/build
+M2P2-LIVE01,Live scope extraction,Groq extracts grounded scope through Supabase retrieval,Passed on 2026-11-26,Live integration
+M2P2-LIVE02,Live verification cleanup,Temporary project and cascaded records are deleted,Passed no record retained,Live integration

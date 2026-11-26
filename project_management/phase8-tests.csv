@@ -1,0 +1,11 @@
+ID,Test,Expected,Actual,Test type
+P8-UT01,Backend regression,All backend tests pass,74 passed,Automated local
+P8-UT02,Python compilation,Application and tests compile,Passed,Automated local
+P8-UT03,Frontend typecheck,No TypeScript errors,Passed,Automated local
+P8-UT04,Frontend lint,No errors or warnings,Passed zero warnings,Automated local
+P8-BLD01,Production build,Optimized static build succeeds,Passed four static pages,Build
+P8-SEC01,Secret boundary,No service credential in tracked source or frontend,Passed placeholder only,Static review
+P8-SEC02,CORS and RLS,Restricted origin and browser roles denied,Passed,Automated and migration review
+P8-IT01,Live database/storage,Health and private bucket pass,Passed on 2026-11-25,Live integration
+P8-IT02,Live ingestion/indexing,Upload extraction vector and indexed status pass,Passed on 2026-11-25,Live integration
+P8-IT03,Live retrieval isolation,Relevant result and no cross-project leakage,Passed similarity 0.3423,Live integration

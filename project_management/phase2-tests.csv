@@ -1,0 +1,14 @@
+ID,Test,Expected,Actual,Test type
+P2-UT01,Phase 1 backend regression,5 tests pass,5 passed,Automated local
+P2-UT02,Project create/list/get/update,Correct responses and status codes,Passed,Automated mocked repository
+P2-UT03,Invalid project input and UUID,HTTP 422,Passed,Automated mocked repository
+P2-UT04,Missing project,HTTP 404,Passed,Automated mocked repository
+P2-UT05,Missing Supabase configuration,HTTP 503 without secret exposure,Passed,Automated local
+P2-UT06,Database and storage failure,HTTP 503,Passed,Automated mocked failure
+P2-UT07,Private storage validation,Private accepted and public rejected,Passed,Automated mocked repository
+P2-UT08,Supabase invalid/error response,Sanitized controlled exception,Passed,Automated MockTransport
+P2-UT09,Frontend typecheck,Successful,Passed,Local command
+P2-UT10,Frontend lint,No errors,Passed with 2 warnings,Local command
+P2-UT11,Frontend production build,Successful,Failed at Next.js worker creation with sandbox spawn EPERM,Local command
+P2-IT01,Live database migration and persistence,Successful,Passed on 2026-11-25,Live integration
+P2-IT02,Live private bucket validation,Private bucket verified,Passed on 2026-11-25,Live integration

@@ -1,0 +1,6 @@
+ID,Task,Priority,Dependency,Status,Actual progress
+P4-01,Implement configurable text chunker,Must,Phase 3,Completed,800-character chunks with 150-character overlap and boundary preference
+P4-02,Preserve source metadata and offsets,Must,P4-01,Completed,Exact character offsets size and extraction metadata stored per chunk
+P4-03,Persist project-scoped chunks,Must,P4-01,Completed,Batched repository insert into existing constrained table
+P4-04,Integrate chunking with ingestion status,Must,P4-03,Completed,Chunks created after extraction and failures mark document failed
+P4-05,Automated tests and documentation,Must,P4-04,Completed,Unit workflow regression and design records updated

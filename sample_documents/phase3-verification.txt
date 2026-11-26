@@ -1,0 +1,3 @@
+AI Project Intelligence verification document.
+Risk: document processing may be delayed.
+Action: validate ingestion status and extracted text metadata.

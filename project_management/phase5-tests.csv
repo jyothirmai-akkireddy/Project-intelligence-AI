@@ -1,0 +1,11 @@
+ID,Test,Expected,Actual,Test type
+P5-UT01,Embedding generation,One normalized 384-vector per input,Passed,Mocked model
+P5-UT02,Empty batch,No model load and empty output,Passed,Automated local
+P5-UT03,Count validation,Mismatch rejected,Passed,Automated local
+P5-UT04,Dimension validation,Non-384 vector rejected,Passed,Automated local
+P5-UT05,Finite validation,NaN or infinite values rejected,Passed,Automated local
+P5-UT06,Vector persistence,Embedding paired with each project-scoped chunk,Passed,Mocked repository
+P5-UT07,Status transition,Document becomes indexed after persistence,Passed,Mocked workflow
+P5-UT08,Regression suite,All previous backend tests pass,Passed,Automated local
+P5-IT01,Real model output,Approved model emits validated 384-vector,Passed with unit norm 1.0,Local runtime
+P5-IT02,Live Supabase indexing,Upload persists non-null vectors and indexed status,Passed on 2026-11-25,Live integration

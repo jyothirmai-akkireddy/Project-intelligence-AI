@@ -1,0 +1,6 @@
+ID,Task,Status
+T01,Repository and structure,Prepared
+T02,FastAPI health API,Implemented
+T03,Frontend shell,Implemented - build pending
+T04,Architecture and research,Prepared
+T05,Verification,Pending local verification

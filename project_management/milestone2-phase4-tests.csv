@@ -1,0 +1,12 @@
+ID,Test,Expected,Actual,Test type
+M2P4-UT01,Strict blocker JSON schema,Every object forbids extra fields and requires declared properties,Passed,Automated local
+M2P4-UT02,Require completed scope,Analysis is rejected without valid completed scope,Passed,Automated mocked services
+M2P4-UT03,Grounded blocker workflow,Retrieved evidence feeds validated persisted output,Passed,Automated mocked services
+M2P4-SEC01,Reject fabricated quote,Quote absent from retrieved content fails and run is marked failed,Passed,Automated local
+M2P4-UT04,Read latest completed blocker run,Repository filters by project agent type and completion state,Passed,Automated repository
+M2P4-API01,Run and retrieve blocker analysis,POST and GET return validated typed output,Passed,Automated API
+M2P4-API02,Map blocker domain failures,Missing project run scope evidence and invalid output map safely,Passed,Automated API
+M2P4-REG01,Backend regression,All backend tests pass,125 passed,Automated local
+M2P4-REG02,Frontend regression,Typecheck lint and optimized build pass,Passed,Automated local/build
+M2P4-LIVE01,Live blocker analysis,Groq produces grounded blockers decisions and actions,Passed on 2026-11-26,Live integration
+M2P4-LIVE02,Live verification cleanup,Temporary project and cascaded records are deleted,Passed no record retained,Live integration

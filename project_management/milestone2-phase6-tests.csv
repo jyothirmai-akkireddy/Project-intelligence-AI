@@ -1,0 +1,9 @@
+ID,Test,Expected,Actual,Test type
+M2P6-FMT01,PDF grounded output validation,All specialist citations match parsed PDF evidence,Passed,Automated local
+M2P6-FMT02,DOCX grounded output validation,All specialist citations match parsed DOCX evidence,Passed,Automated local
+M2P6-FMT03,CSV grounded output validation,All specialist citations match parsed CSV evidence,Passed,Automated local
+M2P6-FMT04,TXT grounded output validation,All specialist citations match parsed TXT evidence,Passed,Automated local
+M2P6-REG01,Backend regression,All backend tests pass,131 passed,Automated local
+M2P6-REG02,Python compilation,Application and tests compile,Passed,Automated local
+M2P6-REG03,Frontend typecheck and lint,TypeScript and ESLint pass,Passed,Automated local
+M2P6-REG04,Frontend production build,Optimized Next.js build succeeds,Passed,Automated build
